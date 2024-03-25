@@ -3,3 +3,4 @@
 ![weight_button](https://github.com/SHOGOP/Spreadsheet_Weights/assets/122035414/c6969adf-e431-41d9-a891-5b0765fa9ee7)
 ![mode_change](https://github.com/SHOGOP/Spreadsheet_Weights/assets/122035414/7b2a0d61-d18d-458d-b83e-cad503aec38e)
 ![filter](https://github.com/SHOGOP/Spreadsheet_Weights/assets/122035414/03d493aa-cd8f-42f5-a7c5-7232b596db8f)
+![slider](https://github.com/SHOGOP/Spreadsheet_Weights/assets/122035414/b18c0a7a-0d54-4658-b5ec-d15f95aef443)
